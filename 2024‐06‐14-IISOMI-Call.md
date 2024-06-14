@@ -19,6 +19,6 @@
 * [YangJsonTools](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/tree/ToolChain/YangJsonTools)
 * [Binary CLI 1.1.14](https://github.com/bartoszm/yang2swagger/releases/tag/1.1.14)
 * It is used, but it creates Version 2.0 Swagger specifications
-* Can be transformed to OpenAPI (version 3.0.0)
+* Can be transformed to OpenAPI (version 3.0.0): [Swagger Editor](https://editor-next.swagger.io)
 ## Tool User Guidelines
 * [UML2Yang Tool User Guide.docx](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/blob/main/ToolingGuidelines/UML2Yang%20Tool%20User%20Guide.docx) describes how to create - from UML - YANG and then Swagger from this YANG
