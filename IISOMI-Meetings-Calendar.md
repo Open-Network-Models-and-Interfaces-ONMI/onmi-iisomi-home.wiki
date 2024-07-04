@@ -5,7 +5,7 @@
 | June 7 | [2024‐06‐07 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9007-IISOMI-Call) |
 | June 14 | [2024‐06‐14 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9014-IISOMI-Call) |
 | June 21 | [2024‐06‐21 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9021-IISOMI-Call) |
-| June 28 |  |
+| June 28 | Cancelled |
 | July 5 | Cancelled |
 | July 12 | Cancelled |
 | July 19 |  |
