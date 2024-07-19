@@ -9,6 +9,10 @@
 | July 5 | Cancelled |
 | July 12 | Cancelled |
 | July 19 |  |
-| July 26 | Cancelled |
-
-
+| July 26 | Cancelled (IETF) |
+| August 2 |  (XK)|
+| August 9 |  (XIK)|
+| August 16 |  (XIK)|
+| August 23 |  (XI)|
+| August 30 |  (XB)|
+| September 6 |   (XB)|
