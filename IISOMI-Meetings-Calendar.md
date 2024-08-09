@@ -11,7 +11,7 @@
 | July 19 | No Minutes |
 | July 26 | Cancelled (IETF) |
 | August 2 |  (XK) Cancelled |
-| August 9 |  (XIK)|
+| August 9 |  (XIK) Cancelled |
 | August 16 |  (XIK)|
 | August 23 |  (XI)|
 | August 30 |  (XB)|
