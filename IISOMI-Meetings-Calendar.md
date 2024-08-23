@@ -1,4 +1,6 @@
 # 2024
+## Meeting Zoom Link
+https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e
 ## Meetings
 | Date | Minutes |
 | ------- | ------- |
@@ -13,6 +15,6 @@
 | August 2 |  (XK) Cancelled |
 | August 9 |  (XIK) Cancelled |
 | August 16 |  (XIK) Cancelled |
-| August 23 |  (XI)|
+| August 23 |  (XI) [2024‐08‐23 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9008%E2%80%9023-IISOMI-Call) |
 | August 30 |  (XB)|
 | September 6 |   (XB)|
