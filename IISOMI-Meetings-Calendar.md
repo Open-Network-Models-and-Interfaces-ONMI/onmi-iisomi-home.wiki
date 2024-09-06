@@ -17,4 +17,4 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | August 16 |  (XIK) Cancelled |
 | August 23 |  (XI) [2024‐08‐23 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9008%E2%80%9023-IISOMI-Call) |
 | August 30 |  (XBIS) Cancelled |
-| September 6 |   (XB)|
+| September 6 |   (XB) KSJ - No Minutes|
