@@ -13,4 +13,4 @@
   * the above gitlab site is the one used for the nightly builts
   * the date of latest change to the gendoc code is the date of the last commit on the gitlab repository 
 * ACTION ITEM 
-  * Scott to confirm the above assumption or take the contact of the Gendoc community (e.g. Tristan Faure).
+  * Scott to confirm the above assumption or talk to the contact of the Gendoc community (e.g. Tristan Faure).
