@@ -4,6 +4,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings
 | Date         | Minutes |
 | ------------ | ------- |
+| November 1    | |
 | October 25    | |
 | October 18    | [2024‐10‐18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9010%E2%80%9018-IISOMI-Call) |
 | October 11    | (XK) No Minutes |
