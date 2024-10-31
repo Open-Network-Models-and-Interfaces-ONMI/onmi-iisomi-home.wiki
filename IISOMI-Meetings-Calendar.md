@@ -5,7 +5,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | Date         | Minutes |
 | ------------ | ------- |
 | November 29   | |
-| November 22   | |
+| November 22   | (XB) |
 | November 15   | |
 | November 8    | (XIS) Cancelled |
 | November 1    | (XIS) Cancelled |
