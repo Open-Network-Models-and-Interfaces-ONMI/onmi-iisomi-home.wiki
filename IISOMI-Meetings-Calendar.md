@@ -4,6 +4,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
+| December 6    | (XB) |
 | November 29   | |
 | November 22   | (XB) |
 | November 15   | |
