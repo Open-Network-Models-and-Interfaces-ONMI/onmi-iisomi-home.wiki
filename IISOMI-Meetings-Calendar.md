@@ -4,7 +4,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| January 3    |         |
+| January 3    | Cancelled |
 
 # 2024
 ## Meeting Zoom Link
@@ -12,10 +12,10 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| December 27  | (XB) |
+| December 27  | Cancelled |
 | December 20  | (XB) |
 | December 13  |      |
-| December 6   | (XB) |
+| December 6   | (XBI) |
 | November 29  | (XB) |
 | November 22  | (XB) |
 | November 15  | (XS) |
