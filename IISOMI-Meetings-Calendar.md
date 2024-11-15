@@ -4,30 +4,34 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| December 6    | (XB) |
-| November 29   | |
-| November 22   | (XB) |
-| November 15   | |
-| November 8    | (XIS) Cancelled |
-| November 1    | (XIS) Cancelled |
-| October 25    | [2024‐10‐25 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9010%E2%80%9025-IISOMI-Call)|
-| October 18    | [2024‐10‐18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9010%E2%80%9018-IISOMI-Call) |
-| October 11    | (XK) No Minutes |
+| January 3    |      |
+| December 27  | (XB) |
+| December 20  | (XB) |
+| December 13  |      |
+| December 6   | (XB) |
+| November 29  | (XB) |
+| November 22  | (XB) |
+| November 15  | (XS) |
+| November 8   | (XIS) Cancelled |
+| November 1   | (XIS) Cancelled |
+| October 25   | [2024‐10‐25 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9010%E2%80%9025-IISOMI-Call)|
+| October 18   | [2024‐10‐18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9010%E2%80%9018-IISOMI-Call) |
+| October 11   | (XK) No Minutes |
 | October 4    | (XIK) Cancelled |
 | September 27 | Cancelled |
 | September 20 | [2024‐09‐20 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9009%E2%80%9020-IISOMI-Call) |
 | September 13 | [2024‐09‐13 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9009%E2%80%9013-IISOMI-Call) |
-| September 6  | (XB) KSJ - No Minutes |
-| August 30    | (XBIS) Cancelled |
-| August 23    | (XI) [2024‐08‐23 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9008%E2%80%9023-IISOMI-Call) |
-| August 16    | (XIK) Cancelled |
-| August 9     | (XIK) Cancelled |
-| August 2     | (XK) Cancelled |
-| July 26      | Cancelled (IETF) |
-| July 19      | No Minutes |
-| July 12      | Cancelled |
-| July 5       | Cancelled |
-| June 28      | Cancelled |
-| June 21      | [2024‐06‐21 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9021-IISOMI-Call) |
-| June 14      | [2024‐06‐14 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9014-IISOMI-Call) |
-| June 7       | [2024‐06‐07 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9007-IISOMI-Call) |
+| September 6 | (XB) KSJ - No Minutes |
+| August 30   | (XBIS) Cancelled |
+| August 23   | (XI) [2024‐08‐23 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9008%E2%80%9023-IISOMI-Call) |
+| August 16   | (XIK) Cancelled |
+| August 9    | (XIK) Cancelled |
+| August 2    | (XK) Cancelled |
+| July 26     | Cancelled (IETF) |
+| July 19     | No Minutes |
+| July 12     | Cancelled |
+| July 5      | Cancelled |
+| June 28     | Cancelled |
+| June 21     | [2024‐06‐21 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9021-IISOMI-Call) |
+| June 14     | [2024‐06‐14 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9014-IISOMI-Call) |
+| June 7      | [2024‐06‐07 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2024%E2%80%9006%E2%80%9007-IISOMI-Call) |
