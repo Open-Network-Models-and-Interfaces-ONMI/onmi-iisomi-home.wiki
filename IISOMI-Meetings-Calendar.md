@@ -1,10 +1,17 @@
+# 2025
+## Meeting Zoom Link
+https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e
+## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
+| Date         | Minutes |
+| ------------ | ------- |
+| January 3    |         |
+
 # 2024
 ## Meeting Zoom Link
 https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| January 3    |      |
 | December 27  | (XB) |
 | December 20  | (XB) |
 | December 13  |      |
