@@ -4,6 +4,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
+| January 17   |  |
+| January 10   | Cancelled |
 | January 3    | Cancelled |
 
 # 2024
