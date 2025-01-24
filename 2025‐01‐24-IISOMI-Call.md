@@ -16,4 +16,7 @@
     * Published guidelines should be sent for information to
       * ITU-T SG15 
 * Plan is to start with "clean" new main versions of the guidelines (e.g. version 2.0)
+* Eclipse/Papyrus forum
+  * New Eclipse/Papyrus «discussion» project [here](https://gitlab.eclipse.org/eclipse/papyrus/discussion)
+  * Old forum (read-only now): https://www.eclipse.org/forums/index.php?t=thread&frm_id=121
 * Draft editor versions have also a patch version number (e.g. version 1.2.01)
