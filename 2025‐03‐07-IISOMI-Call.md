@@ -6,5 +6,6 @@
   * Bernd Zeuner
 
 # Discussions
-  * Italo explained the issue of having two different classes with the same name. The example model foobar@2025-03-01.zip was distributed before via e-mail.<br>
-    The question/doubt was how to fix this issue; either in UML/Papyrus or by defining different rules for versioning UML projects.
+  * Italo explained the issue of ending up having two different classes with the same name. The example model foobar@2025-03-01.zip was distributed before via e-mail.<br>
+    The meeting was used to come to a common understanding of the issue.<br>
+    Italo created an issue on this topic: [#312](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/312)
