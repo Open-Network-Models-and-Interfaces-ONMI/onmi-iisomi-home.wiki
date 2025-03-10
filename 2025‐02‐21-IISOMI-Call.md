@@ -14,7 +14,7 @@
     * Do we have a critical mass to do the job?
       * Invite other Payrus editors to join IISOMI
       * Share lessons learnt on how to use Papyrus
-      * Doe it help to move the IISOMI meeting to another timeslot?
+      * Does it help to move the IISOMI meeting to another timeslot?
     * Do we need a IISOMI TST (send call reminders, set-up the agenda, lead the call, write the minutes)?
    
       
