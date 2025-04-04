@@ -6,8 +6,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | ------------ | ------- |
 | April 25 | (xIB) |
 | April 18 | (xB) |
-| April 11 | |
-| April 4 | (xK) |
+| April 11 | {I} |
+| April 4 | [2025-04-04 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9004%E2%80%9004-IISOMI-Call) |
 | March 28 | Cancelled (ITU-T) |
 | March 21 | Cancelled (ITU-T) |
 | March 14 | [2025‐03‐14 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9003%E2%80%9014-IISOMI-Call) |
