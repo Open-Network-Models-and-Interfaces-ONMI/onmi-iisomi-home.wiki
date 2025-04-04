@@ -4,8 +4,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| April 25 | (xIB) |
-| April 18 | (xB) |
+| April 25 | (xIBJ) |
+| April 18 | (xJB) |
 | April 11 | {I} |
 | April 4 | [2025-04-04 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9004%E2%80%9004-IISOMI-Call) |
 | March 28 | Cancelled (ITU-T) |
