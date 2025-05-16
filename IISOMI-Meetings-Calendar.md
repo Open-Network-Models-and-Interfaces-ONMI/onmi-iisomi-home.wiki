@@ -13,8 +13,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | May 16 | {lB} |
 | May 9 | Cancelled (xIJS) |
 | May 2 | [2025‐05‐02 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9005%E2%80%9002-IISOMI-Call) |
-| April 25 | Cancelled (xIBJ) |
-| April 18 | Cancelled (xJBS) |
+| April 25 | Cancelled |
+| April 18 | Cancelled |
 | April 11 | [2025-04-11 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9004%E2%80%9011-IISOMI-Call) |
 | April 4 | [2025-04-04 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9004%E2%80%9004-IISOMI-Call) |
 | March 28 | Cancelled (ITU-T) |
