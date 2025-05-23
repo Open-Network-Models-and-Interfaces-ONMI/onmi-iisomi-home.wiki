@@ -9,7 +9,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | June 13 | Cancelled (ITU-T) |
 | June 6 | (xK) |
 | May 30 | {lI} (xK) |
-| May 23 | {lB} (xKS) |
+| May 23 | Cancelled |
 | May 16 | Cancelled |
 | May 9 | Cancelled |
 | May 2 | [2025‐05‐02 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9005%E2%80%9002-IISOMI-Call) |
