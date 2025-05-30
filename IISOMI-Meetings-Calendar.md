@@ -7,8 +7,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | June 27 | |
 | June 20 | |
 | June 13 | Cancelled (ITU-T) |
-| June 6 | (xK) |
-| May 30 | {lI} (xK) |
+| June 6 | {mB} (xK) |
+| May 30 | Cancelled |
 | May 23 | Cancelled |
 | May 16 | Cancelled |
 | May 9 | Cancelled |
