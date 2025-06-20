@@ -4,11 +4,12 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| July 25 |
-| July 18 |
-| July 11 |
-| July 4 |
-| June 27 | |
+| August 1 | {xS} |
+| July 25 | Cancelled (IETF) |
+| July 18 | |
+| July 11 | |
+| July 4 | {mB} {xS} |
+| June 27 | {mS} {xI} |
 | June 20 | {mI} |
 | June 13 | Cancelled (ITU-T) |
 | June 6 | Cancelled |
