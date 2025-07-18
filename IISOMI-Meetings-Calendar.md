@@ -11,7 +11,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | August 8 | {mS} {xK} |
 | August 1 | Cancelled (IEEE) |
 | July 25 | Cancelled (IETF) |
-| July 18 | {mI} |
+| July 18 | [2025‐07‐18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9007%E2%80%9018-IISOMI-Call) |
 | July 11 | [2025‐07‐11 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9007%E2%80%9011-IISOMI-Call) |
 | July 4 | Cancelled |
 | June 27 | [2025‐06‐27 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9006%E2%80%9027-IISOMI-Call) |
