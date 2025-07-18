@@ -4,7 +4,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| September 5 | {mS} {xK} |
+| September 5 | {mS} {xBK} |
 | August 29 | Cancelled |
 | August 22 | {mS} {xI} |
 | August 15 | {mK} {xI} |
