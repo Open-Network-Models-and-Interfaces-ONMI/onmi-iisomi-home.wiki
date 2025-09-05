@@ -7,7 +7,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | September 26 | {m} {x} |
 | September 19 | {m} {x} |
 | September 12 | {m} {x} |
-| September 5 | {mS} {xBK} |
+| September 5 | {mS} {xBKI} |
 | August 29 | Cancelled |
 | August 22 | [2025-08-22 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9008%E2%80%9022-IISOMI-Call) |
 | August 15 | Cancelled |
