@@ -4,8 +4,11 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
-| September 26 | {m} {x} |
-| September 19 | {mK} {x} |
+| October 17 | {m} {x} |
+| October 10 | {mB} {x} |
+| October 3 | Cancelled |
+| September 26 | Cancelled |
+| September 19 | [2025-09-19 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9009%E2%80%9019-IISOMI-Call) |
 | September 12 | [2025-09-12 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9009%E2%80%9012-IISOMI-Call) |
 | September 5 | [2025-09-05 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9009%E2%80%9005-IISOMI-Call) |
 | August 29 | Cancelled |
