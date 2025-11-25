@@ -9,7 +9,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | December 12 | {m} {x} |
 | December 5 | {m} {x} |
 | November 28 | {mB} {xK} |
-| November 21 | {mI} {xK} |
+| November 21 | [2025‐11-21 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9011%E2%80%9021-IISOMI-Call) |
 | November 14 | Cancelled |
 | November 7 | Cancelled (IETF) |
 | October 31 | [2025‐10‐31 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9010%E2%80%9031-IISOMI-Call) |
