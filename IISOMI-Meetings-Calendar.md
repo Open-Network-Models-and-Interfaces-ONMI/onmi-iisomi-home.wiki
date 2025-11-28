@@ -4,11 +4,16 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
+| January 30 | {m} {x} |
+| January 23 | {m} {x} |
+| January 16 | {m} {x} |
+| January 9 | {m} {x} |
+| January 2 | Cancelled |
 | December 26 | Cancelled |
 | December 19 | {m} {xB} |
-| December 12 | {m} {x} |
-| December 5 | {m} {x} |
-| November 28 | {mB} {xK} |
+| December 12 | {mB} {x} |
+| December 5 | {mI} {x} |
+| November 28 | [2025‐11-28 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9011%E2%80%9028-IISOMI-Call) |
 | November 21 | [2025‐11-21 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9011%E2%80%9021-IISOMI-Call) |
 | November 14 | Cancelled |
 | November 7 | Cancelled (IETF) |
