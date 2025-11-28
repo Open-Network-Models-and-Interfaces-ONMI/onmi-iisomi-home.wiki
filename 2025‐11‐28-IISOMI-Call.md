@@ -9,4 +9,8 @@
     * The diagrams imported from 2020-06 version look OK
     * Further testing is still required
   * Relationship between the support stereotype and the multiplicity
-    * Section 5.10 (Qualifiers and Conditions) in the [UML Modelling Guidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/blob/develop/UmlModellingGuidelines/Draft_TR-514_UML_Modeling_Guidelines_v1.3.04.docx) defines these relationships in a table
+    * Section 5.10 (Qualifiers and Conditions) in the [UML Modelling Guidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/blob/develop/UmlModellingGuidelines/Draft_TR-514_UML_Modeling_Guidelines_v1.3.04.docx) defines these relationships in a table<br>
+This table needs to be enhanced to cover also the guidelines for the existence of the attribute.
+  * Association member ends
+    * The member ends of an association become attributes in UML. Having therefore the same properties as attributes.
+    * This is also true for the _writeAllowed_ property having CREATE_AND_UPDATE as its default value. We need further discussion if this is applicable.
