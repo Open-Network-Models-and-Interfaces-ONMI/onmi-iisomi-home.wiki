@@ -1,7 +1,7 @@
-# 2025
-## Meeting Zoom Link
+# Meeting Zoom Link
 https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
+# 2026
 | Date         | Minutes |
 | ------------ | ------- |
 | January 30 | {mB} {xKS} |
@@ -9,9 +9,13 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | January 16 | {mS} {xJ} |
 | January 9 | {mK} {x} |
 | January 2 | Cancelled |
+
+# 2025
+| Date         | Minutes |
+| ------------ | ------- |
 | December 26 | Cancelled |
 | December 19 | {mS} {xBJ} |
-| December 12 | {mB} {x} |
+| December 12 | [2025‐12‐12 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9012%E2%80%9012-IISOMI-Call) |
 | December 5 | [2025‐12-05 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9012%E2%80%9005-IISOMI-Call) |
 | November 28 | [2025‐11-28 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9011%E2%80%9028-IISOMI-Call) |
 | November 21 | [2025‐11-21 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9011%E2%80%9021-IISOMI-Call) |
@@ -63,9 +67,6 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | January 3    | Cancelled |
 
 # 2024
-## Meeting Zoom Link
-https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e
-## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
 | Date         | Minutes |
 | ------------ | ------- |
 | December 27  | Cancelled |
