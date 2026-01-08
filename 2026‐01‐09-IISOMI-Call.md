@@ -1,6 +1,7 @@
 # Participants
   * Italo Busi
   * Scott Mansfield
+  * ...
   * Kam Lam
 
 # Agenda
