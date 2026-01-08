@@ -8,6 +8,8 @@
   * Papyrus 7.1
 
 # Discussion
+  * Papurus Release 7.1.0 download site: [Papurus Release 7.1.0](https://download.eclipse.org/justj/?file=modeling/mdt/papyrus/papyrus-desktop/rcp/2025-06/7.1.0)
+    * In the Configuration setting file papyrus-desktop, s/Xms256m/Xms4096/, s/Xmx1024m/Xmx8192m/ 
   * Papyrus Release 7.1.0 tests
     * See [2025‐12‐19 IISOMI Call minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2025%E2%80%9012%E2%80%9019-IISOMI-Call) for testing of the latest version of Papyrus and Gendoc working with existing models
        * Existing models work, the diagrams work, gendoc works
