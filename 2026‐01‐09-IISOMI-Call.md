@@ -1,5 +1,6 @@
 # Participants
   * Italo Busi
+  * Bernd Zeuner
   * Scott Mansfield
   * ...
   * Kam Lam
