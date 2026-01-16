@@ -1,8 +1,8 @@
 # Participants
   * Bernd Zeuner
-  * Scott Mansfield
   * Italo Busi
   * Kam Lam
+  * Scott Mansfield
 
 # Agenda
   * Papyrus 7.1
