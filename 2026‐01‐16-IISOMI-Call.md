@@ -31,4 +31,4 @@
 * Next test is to test GenDoc with new environment and Sirius Diagrams.
 
 # Meetings
-  * 23 Jan is the next meeting [meeting list](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/IISOMI-Meetings-Calendar#meetings)
+  * 13 Feb is the next meeting [meeting list](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/IISOMI-Meetings-Calendar#meetings)
