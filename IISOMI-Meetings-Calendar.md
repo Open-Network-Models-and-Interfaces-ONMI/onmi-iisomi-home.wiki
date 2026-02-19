@@ -5,8 +5,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | Date         | Minutes |
 | ------------ | ------- |
 | February 27 | {mB} {x} |
-| February 20 | {mI} {xK} |
-| February 13 | {mS} {xIK} |
+| February 20 | Cancelled |
+| February 13 | Cancelled |
 | February 6 | Cancelled |
 | January 30 | Cancelled |
 | January 23 | Cancelled |
