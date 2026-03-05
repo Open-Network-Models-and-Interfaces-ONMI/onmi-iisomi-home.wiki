@@ -7,7 +7,7 @@
   * Papyrus 7.1.0 (2025-06)
      * Any new issues? 
   * General discussion on IISOMI moving forward
-  * [GitHub issues](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317)
+  * [GitHub issues](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues)
   * Plan the next steps of the deliverable publications
 
 # Discussion
