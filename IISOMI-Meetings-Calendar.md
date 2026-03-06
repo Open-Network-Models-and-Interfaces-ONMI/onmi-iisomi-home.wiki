@@ -11,7 +11,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | March 27 | {mB} {x} ${\textsf{\color{red}one hour earlier for people in Europe}}$ |
 | March 20 | Cancelled |
 | March 13 | {mS} {xI} ${\textsf{\color{red}one hour earlier for people in Europe}}$ |
-| March 6 | {mK} {xB} |
+| March 6 | [2026‐03‐06 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9003%E2%80%9006-IISOMI-Call) |
 | February 27 | [2026‐02‐27 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9002%E2%80%9027-IISOMI-Call) |
 | February 20 | Cancelled |
 | February 13 | Cancelled |
