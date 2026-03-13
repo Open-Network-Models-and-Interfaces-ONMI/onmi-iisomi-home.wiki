@@ -14,4 +14,5 @@
   * Consider an IISOMI meeting 16 April (Thursday) during the Q12-Q14 Interim in London (1400 BST/1500 CEST).  AI: Scott to ask Stephen and Liping.
 
 # Next Meeting
+  * 27 March 2026 lead by Bernd
   * 10 April 2026 lead by Italo
