@@ -5,7 +5,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | Date         | Minutes |
 | ------------ | ------- |
 | April 24 | {mK} {xI} |
-| April 17 | {mS} {xIS} may be used for a session with ITU-T Q14/15 |
+| April 17* | {mS} {xIS} may change to 16 Thursday for having a session with ITU-T Q14/15 |
 | April 10 | {mI} {x} |
 | April 3 | Cancelled |
 | March 27 | {mB} {x} ${\textsf{\color{red}one hour earlier for people in Europe}}$ |
