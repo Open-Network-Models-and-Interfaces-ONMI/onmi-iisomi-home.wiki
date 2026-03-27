@@ -4,11 +4,11 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
-| May 29 | {m} {x} |
-| May 22 | {m} {x} |
+| May 29 | {m} {xK} |
+| May 22 | {m} {xIK} |
 | May 15 | {m} {x} |
 | May 8 | {m} {x} |
-| May 1 | {m} {xB} |
+| May 1 | {m} {xBI} |
 | April 24 | {mK} {xI} |
 | April 17* | {mS} {xIS} may change to 16 Thursday for having a session with ITU-T Q14/15 |
 | April 10 | {mI} {x} |
