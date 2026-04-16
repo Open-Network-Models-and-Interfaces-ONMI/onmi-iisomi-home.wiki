@@ -3,6 +3,7 @@
   * Italo Busi
   * Kam Lam
   * Bernd Zeuner
+  * Jonathan Sadler
 
 # Agenda
   * [IISOMI Wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki)
