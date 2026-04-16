@@ -11,7 +11,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | May 1 | {m} {xBI} |
 | April 24 | {mK} {xI} |
 | April 16* | {mS} {x} *Thursday a session with ITU-T Q14/15, uses different zoom see onmi-iisomi mailing list |
-| April 10 | {mI} {x} |
+| April 10 | Cancelled |
 | April 3 | Cancelled |
 | March 27 | [2026‐03‐27 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9003%E2%80%9027-IISOMI-Call) ${\textsf{\color{red}one hour earlier for people in Europe}}$ |
 | March 20 | Cancelled |
