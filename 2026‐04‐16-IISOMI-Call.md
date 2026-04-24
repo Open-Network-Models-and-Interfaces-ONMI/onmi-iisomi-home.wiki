@@ -18,7 +18,7 @@
 
 # Discussion
   * [IISOMI wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki)
-    * Has an [issues list](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/issues) and other useful areas.
+    * Has an [issues list](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues) and other useful areas.
   * Migration to Papyrus 7.1:  There are two issues that could drive the desire to move to Papyrus 7.1.
     * Fix for the resolution bug in the old version.  The resolution of the screen must be set to 100% when drawing diagrams in Papyrus 6.7, otherwise the diagrams do not render correctly.  This bug is fixed in Papyrus 7.1.
     * Copy diagrams works in Papyrus 7.1
