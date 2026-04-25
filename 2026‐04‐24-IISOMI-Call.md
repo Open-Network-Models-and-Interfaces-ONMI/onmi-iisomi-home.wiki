@@ -11,8 +11,8 @@
 
 # Discussions
   * Meeting with Q12-Q14 in London<br>
-    There is a management requirement about SKI_key between Q11/15 and Q14/15. It is pending on the management requirement, if any, to be specified by Q14.<br>
-    At the moment there is nothing for IISOMI to consider yet.
+    On the management of the security key (SKI_key), the management information (MI) to be exchanged within the OTN device between the management plant and the atomic functions are yet to be specified in ITU-T SG15 WP3 among Q11/15 and Q14/15. Once the MI signals are defined in Q11/15, the UML modeling will follow in Q14/15.<br>
+    At the moment there is no modeling consultation request from Q14/15 to IISOMI yet.
   * New Papyrus 7.1.0 issue<br>
     Copy&Paste of diagrams works in Papyrus 7.1.0 but the copied associations are marked as imported (imported from the Associations package to the ClassDiagrams package). Deleting the associations from the diagram and reinserting them solves this issue.<br>
     A description of this new issue has been added to [#318](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/318)
