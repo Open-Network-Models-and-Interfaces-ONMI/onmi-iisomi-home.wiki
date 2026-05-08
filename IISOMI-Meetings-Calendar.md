@@ -4,10 +4,14 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
+| June 26 | {m} {x} |
+| June 19 | {m} {x} |
+| June 12 | {m} {x} |
+| June 5 | {m} {x} |
 | May 29 | {m} {xK} |
-| May 22 | {m} {xIK} |
+| May 22 | {m} {xIKB} |
 | May 15 | {m} {x} |
-| May 8 | {m} {xS} |
+| May 8 | {mI} {xS} |
 | May 1 | Cancelled |
 | April 24 | [2026‐04‐24 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9004%E2%80%9024-IISOMI-Call) |
 | April 16* | [2026‐04‐16 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9004%E2%80%9016-IISOMI-Call) *In conjunction with ITU-T Q12/15 & Q14/15 Interim Meeting |
