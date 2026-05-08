@@ -2,6 +2,7 @@
   * Bernd Zeuner
   * Jonathan Sadler
   * Kam Lam
+  * Scott Mansfield
   * Italo Busi
 
 # Agenda
