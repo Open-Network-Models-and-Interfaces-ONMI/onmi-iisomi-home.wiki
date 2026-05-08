@@ -6,14 +6,14 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | ------------ | ------- |
 | July 31 | {m} {x} |
 | July 24 | {m} {xBI} |
-| July 17 | {m} {x} |
-| July 10 | Cancelled (ITU-T SG15) |
-| July 3 | Cancelled (ITU-T SG15) |
-| June 26 | {mK} {x} |
+| July 17 | {m} {xS} |
+| July 10 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
+| July 3 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
+| June 26 | {mK} {xS} |
 | June 19 | {mB} {xK} |
 | June 12 | {mI} {xK} |
-| June 5 | {mK} {x} |
-| May 29 | {mB} {xIK} |
+| June 5 | {mK} {xS} |
+| May 29 | {mS} {xIK} |
 | May 22 | Cancelled |
 | May 15 | {mB} {x} |
 | May 8 | [2026‐05-08 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9005%E2%80%9008-IISOMI-Call) |
