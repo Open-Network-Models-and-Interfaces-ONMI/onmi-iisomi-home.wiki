@@ -1,5 +1,5 @@
 # Participants
-  * 
+  * The meeting didn't occur.  Carry forward the agenda items to the next meeting.
 
 # Agenda
   * Action Item Review
