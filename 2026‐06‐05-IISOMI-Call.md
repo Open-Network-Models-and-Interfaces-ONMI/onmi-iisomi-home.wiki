@@ -24,7 +24,7 @@
       There was a question if such a table could be created automatically and how do we have to structure this text in Papyrus to enable this.<br><br>
       **Agreement:** Since this table is not in line with the structure defined in the IISOMI _OpenModelStatement_ stereotype definition, it is **not** added to the IISOMI guidelines.
 
-    * An additional issue was found based on ITU-T table above:<br>
+    * An additional issue was found based on the ITU-T table above:<br>
       The _revision.description_ property could contain quite a long text which may not fit into a single line; i.e., if text needs to wrap to the next line, it is not indented at the beginning of that line. While it is possible to insert a line feed into the Papyrus _comment_, it is difficult to predict exactly where it will appear.<br>
       This is also an issue for the IISOMI guidelines and needs further investigation.
   * Other agenda items were not discussed.
