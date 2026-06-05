@@ -1,4 +1,5 @@
 # Participants
+  * Scott Mansfield
   * Jonathan Sadler
   * Italo Busi
   * Bernd Zeuner
