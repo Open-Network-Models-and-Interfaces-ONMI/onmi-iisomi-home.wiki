@@ -4,16 +4,16 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
-| July 31 | {m} {x} |
-| July 24 | {m} {xBI} |
-| July 17 | {m} {xS} |
+| July 31 | {mI} {x} |
+| July 24 | Cancelled (IETF) |
+| July 17 | {mB} {xS} |
 | July 10 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
 | July 3 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
 | June 26 | {mK} {xS} |
 | June 19 | {mB} {xK} |
 | June 12 | {mI} {xK} |
-| June 5 | {mK} {xS} |
-| May 29 | {mS} {xIK} [2026-05-29 ISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9005%E2%80%9029-IISOMI-Call) |
+| June 5 | [2026-06-05 ISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9006%E2%80%9005-IISOMI-Call) |
+| May 29 | [2026-05-29 ISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9005%E2%80%9029-IISOMI-Call) |
 | May 22 | Cancelled |
 | May 15 | [2026‐05-15 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9005%E2%80%9015-IISOMI-Call) |
 | May 8 | [2026‐05-08 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9005%E2%80%9008-IISOMI-Call) |
