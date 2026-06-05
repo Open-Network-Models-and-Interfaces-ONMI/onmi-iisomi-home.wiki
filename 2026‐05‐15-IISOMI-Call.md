@@ -15,7 +15,7 @@
 # Discussions
   * OpenModelStatement
     * Models which do not use Gendoc store the information in the OpenModelStatement Stereotype as is
-    * Models whose use Gendoc in order to extract the necessary information:
+    * Models which use Gendoc in order to extract the necessary information:
       * The OpenModelStatement properties **contact** and **revision** are defined in two different mandatory _Applied comments_
       * The defined **optional** properties of _contact_ and _revision_ who do not have a value shall be omitted
     * Regarding _Is it possible to format the "- description: " to align long description on a tab right after "- description:"_
