@@ -1,6 +1,6 @@
 # Participants
 
-# Agenda
+# Draft Agenda
   * Action Item Review
   * Cross referencing multiple versions of the same model: [issue #312](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/312)
   * Fill out OpenModelStatements in the Data Dictionary: [#314](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/314)
