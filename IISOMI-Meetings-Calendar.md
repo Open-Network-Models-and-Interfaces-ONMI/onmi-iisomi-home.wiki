@@ -13,7 +13,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | July 17 | {mB} {xS} |
 | July 10 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
 | July 3 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
-| June 26 | {mK} {x} |
+| June 26 | [2026‐06‐26 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9006%E2%80%9026-IISOMI-Call) |
 | June 19 | [2026‐06‐19 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9006%E2%80%9019-IISOMI-Call) |
 | June 12 | Cancelled |
 | June 5 | [2026-06-05 ISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9006%E2%80%9005-IISOMI-Call) |
