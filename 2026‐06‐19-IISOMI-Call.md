@@ -14,7 +14,7 @@
 
 # Discussions
   * OpenModelStatement
-    * Italo created a Word-Makro that is collapsing many tabs into one tab and converting the strinh into a table. This needs to be applied manually on the DD created by Gendoc.
+    * Italo created a Word-Makro that is collapsing many tabs into one tab and converting the string into a table. This needs to be applied manually on the DD created by Gendoc.
     * Scott is still working on a solution that solve the issue inside the Gendoc script.
     * So far ITU-T does not create a table for the contact property.
     * We will try to align the IISOMI and ITU-T structure of the revision table. From ITU-T perspective it is also possible to propose to switch columns and rows.
