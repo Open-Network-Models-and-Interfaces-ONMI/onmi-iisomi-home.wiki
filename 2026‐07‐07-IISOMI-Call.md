@@ -19,6 +19,5 @@
     * Figure 7.2.2 is fine, and describes how the models are related.
 The Module terminology is useful to describe the files and relationships related to papyrus projects.
 
-# Next Meetings
-  * 17 July 2026 lead by Bernd
+# Next Meeting
   * 31 July 2026 lead by Italo
