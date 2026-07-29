@@ -16,7 +16,7 @@
     * Add the maturity level stereotype printing after the constraint name.
   * UML model related terminology: [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317)
     * Discuss section 7.2.2 Model Structure of the [UmlModellingGuidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/tree/develop/UmlModellingGuidelines)
-    * Figure 7.2.2 is fine, and describes how the models are related.
+    * Figure 7.2 is fine, and describes how the models are related.
 The Module terminology is useful to describe the files and relationships related to papyrus projects.
 
 # Next Meeting
