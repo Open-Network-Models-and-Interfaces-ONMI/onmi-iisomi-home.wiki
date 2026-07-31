@@ -4,10 +4,14 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
-| August 28 | {m} {x} |
-| August 21 | {m} {x} |
-| August 14 | {m} {x} |
-| August 7 | {m} {x} |
+| September 25 | {mS} {xI} |
+| September 18 | {mB} {xS} |
+| September 11 | {mI} {xB} |
+| September 4 | Cancelled |
+| August 28 | {mK} {xI} |
+| August 21 | {mB} {xI} |
+| August 14 | Cancelled |
+| August 7 | {mS} {x} |
 | July 31 | {mI} {x} |
 | July 24 | Cancelled (IETF Week) |
 | July 17 | Cancelled |
