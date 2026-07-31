@@ -20,7 +20,7 @@
 
 # Discussions
 
-  * Fill out OpenModelStatements in the Data Dictionary: [#314](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/314#issuecomment-5143687618)
+  * Fill out OpenModelStatements in the Data Dictionary: [#314-comment](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/314#issuecomment-5143687618)
 
 # Next Meeting
   * 7 August 2026 lead by Scott
