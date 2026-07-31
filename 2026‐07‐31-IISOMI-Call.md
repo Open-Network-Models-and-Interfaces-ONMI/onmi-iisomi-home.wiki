@@ -18,7 +18,5 @@
     * Papyrus 7.1.0 (2025-06) Recommendations: [#318](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/318)
   * AOB
 
-Note that issue [#314](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/314) has been recently closed
-
 # Next Meeting
   * TBD
