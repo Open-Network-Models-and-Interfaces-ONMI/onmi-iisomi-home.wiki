@@ -1,7 +1,8 @@
 # Participants
-  * Bernd Zeuner (TBC)
-  * Scott Mansfield (TBC)
-  * Kam Lam (TBC)
+  * Bernd Zeuner
+  * Kam Lam
+  * Jonathan Sadler
+  * Scott Mansfield
   * Italo Busi
 
 # Agenda
@@ -9,6 +10,7 @@
     * Call plan (schedule, moderator)
   * Plan the next steps of the deliverable publications
   * Discussion Topics
+    * Fill out OpenModelStatements in the Data Dictionary: [#314](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/314)
     * Extending description and references: [#315](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/315)
     * UML model related terminology: [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317)
     * Cross referencing multiple versions of the same model: [#312](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/312)
