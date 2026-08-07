@@ -4,12 +4,13 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
+| October 2 | {m} {xI} |
 | September 25 | {mS} {xI} |
 | September 18 | {mB} {xS} |
 | September 11 | {mI} {xB} |
 | September 4 | Cancelled |
-| August 28 | {mK} {xI} |
-| August 21 | {mB} {xI} |
+| August 28 | {mS} {xIK} |
+| August 21 | {mB} {xIK} |
 | August 14 | Cancelled |
 | August 7 | {mS} {x} |
 | July 31 | [2026‐07‐31 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9007%E2%80%9031-IISOMI-Call) |
