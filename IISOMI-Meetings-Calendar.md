@@ -10,7 +10,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | October 9 | {m} {x} |
 | October 2 | {m} {xI} |
 | September 25 | {mS} {xI} |
-| September 18 | {mB} {xS} |
+| September 18 | {m} {xSB} |
 | September 11 | {mI} {xB} |
 | September 4 | Cancelled |
 | August 28 | Cancelled |
