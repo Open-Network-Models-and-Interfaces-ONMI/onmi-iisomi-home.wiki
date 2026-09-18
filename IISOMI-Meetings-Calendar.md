@@ -4,12 +4,16 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
-| October 30 | {m} {x} |
-| October 23 | {m} {x} |
-| October 16 | {m} {x} |
-| October 9 | {m} {x} |
-| October 2 | {m} {xI} |
-| September 25 | {mS} {xI} |
+| November 27 | Cancelled |
+| November 20 | {m} {xIS} (IETF 127) |
+| November 13 | {m} {xS} |
+| November 6 | {m} {xJI} |
+| October 30 | Cancelled (ITU-T SG15): may setup a joint session with ITU-T |
+| October 23 | {m} {x} (To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT) |
+| October 16 | {m} {xI} (To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT) |
+| October 9 | {m} {x} (To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT) |
+| October 2 | {m} {xI} (To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST) |
+| September 25 | {mS} {xI} (To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST) |
 | September 18 | {mI} {xSB} |
 | September 11 | Cancelled |
 | September 4 | Cancelled |
