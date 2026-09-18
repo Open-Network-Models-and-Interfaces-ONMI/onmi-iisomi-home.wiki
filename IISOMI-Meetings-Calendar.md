@@ -14,7 +14,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | October 9 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
 | October 2 | {m} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
 | September 25 | {mS} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
-| September 18 | {mI} {xSB} |
+| September 18 | [2026‐09-18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9009%E2%80%9018-IISOMI-Call) |
 | September 11 | Cancelled |
 | September 4 | Cancelled |
 | August 28 | Cancelled |
