@@ -25,6 +25,6 @@
   * Extending description and references: [#315](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/315#issuecomment-5730856855)
 
 # Next Meeting
-  * 25 September 2026 lead by Scott $\color{#DB372D}{\textsf{𝗮𝘁\ 𝟳𝗮𝗺\ 𝗘𝗗𝗧,\ 𝟭𝗽𝗺\ 𝗖𝗘𝗦𝗧,\ 𝟵𝗽𝗺\ 𝗔𝗘𝗦𝗧}}$
+  * 25 September 2026 lead by Scott ⚠️ $\color{#DB372D}{\textsf{at 7am EDT, 1pm CEST, 9pm AEST}}$
 
 Note: Kam to provide Scott a backup link for the Zoom meeting if not yet rescheduled by Linux Foundation
