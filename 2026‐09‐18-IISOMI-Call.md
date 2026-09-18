@@ -1,8 +1,9 @@
 # Participants
 
   * Jonathan Sadler
+  * Kam Lam
   * Scott Mansfield
-  * Bernd Zeuner
+  * Italo Busi
 
 # Agenda
   * Administrative
@@ -20,8 +21,10 @@
 
 # Discussions
 
-  * .
+  * Fill out OpenModelStatements in the Data Dictionary: [#314](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/314#issuecomment-5730828854)
+  * Extending description and references: [#315](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/315#issuecomment-5730856855)
 
 # Next Meeting
-  * 28 August 2026 lead by Scott
-  * 11 September 2026 lead by Italo
+  * 25 September 2026 lead by Scott **at 7am EDT, 1pm CEST, 9pm AEST**
+
+Note: Kam to provide Scott a backup link for the Zoom meeting if not yet rescheduled by Linux Foundation
