@@ -9,9 +9,9 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | November 13 | {m} {xS} |
 | November 6 | {m} {xJI} |
 | October 30 | Cancelled (ITU-T SG15): ⚠️ $\color{red}{\textsf{may setup a joint session with ITU-T}}$ |
-| October 23 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
-| October 16 | {m} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
-| October 9 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
+| October 23 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
+| October 16 | {m} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
+| October 9 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
 | October 2 | {m} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
 | September 25 | {mS} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
 | September 18 | {mI} {xSB} |
