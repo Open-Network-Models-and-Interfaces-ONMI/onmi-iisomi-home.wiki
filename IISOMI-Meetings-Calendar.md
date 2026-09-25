@@ -8,12 +8,12 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | November 20 | {m} {xIS} (IETF 127) |
 | November 13 | {m} {xS} |
 | November 6 | {m} {xJI} |
-| October 30 | Cancelled (ITU-T SG15): ⚠️ $\color{red}{\textsf{may setup a joint session with ITU-T}}$ |
-| October 23 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
-| October 16 | {m} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
-| October 9 | {m} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
-| October 2 | {m} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
-| September 25 | {mS} {xI} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 9pm AEST)}}$ |
+| October 30 | {mS} tbd (ITU-T SG15): ⚠️ $\color{red}{\textsf{setup a joint session with ITU-T}}$ |
+| October 23 | {mB} {xS} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
+| October 16 | Cancelled |
+| October 9 | {mS} {x} ⚠️ $\color{red}{\textsf{(To be rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
+| October 2 | Cancelled |
+| September 25 | [2026‐09‐25 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9009%E2%80%9025-IISOMI-Call)  |
 | September 18 | [2026‐09-18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9009%E2%80%9018-IISOMI-Call) |
 | September 11 | Cancelled |
 | September 4 | Cancelled |
