@@ -17,7 +17,7 @@
 # Discussions
 
   * The UML Information Model name conventions (UML Modelling Guidelines, section 7.1) have been enhanced to allow periods. Periods are used in ITU-T; example: G.875.
-  * The Module name conventions (UML Modelling Guidelines, section 7.2.2) have been clarified: UpperCamelCase and kebab-case style are allowed but within a given UML Information Model all Modules must use the same naming conventions. Examples: TapiCommon, itut-cbr.
+  * The Module name conventions (UML Modelling Guidelines, section 7.2.2) have been clarified: UpperCamelCase and kebab-case style are allowed but within a given UML Information Model all Modules must use the same naming convention. Examples: TapiCommon, itut-cbr.
 
 # Next Meeting
   * 9 October 2026 lead by Scott ⚠️ $\color{#DB372D}{\textsf{at 7am EDT, 1pm CEST, 9pm AEST}}$
