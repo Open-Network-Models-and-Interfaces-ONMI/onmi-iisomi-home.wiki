@@ -1,13 +1,22 @@
 # Meeting Zoom Link
 https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e
 ## Meetings (Normally every Friday 9:00-10:00 AM US Eastern Time)
+# 2027
+| Date         | Minutes |
+| ------------ | ------- |
+| January 08 | {mB} {} |
+| January 01 | Cancelled |
 # 2026
 | Date         | Minutes |
 | ------------ | ------- |
+| December 25 | Cancelled |
+| December 18 | {mI} {} |
+| December 11 | {mK} {xB} |
+| December 04 | {mS} {xBI} |
 | November 27 | Cancelled |
-| November 20 | {m} {xIS} (IETF 127) |
-| November 13 | {m} {xS} |
-| November 6 | {m} {xJI} |
+| November 20 | {mB} {xIS} (IETF 127) |
+| November 13 | {mI} {xS} |
+| November 6 | {mK} {xJI} |
 | October 30 | {mS} tbd (ITU-T SG15): ⚠️ $\color{red}{\textsf{setup a joint session with ITU-T}}$ |
 | October 23 | {mB} {xS} ⚠️ $\color{red}{\textsf{(Rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
 | October 16 | Cancelled |
