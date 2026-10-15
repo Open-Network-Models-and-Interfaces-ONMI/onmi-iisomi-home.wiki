@@ -20,7 +20,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | October 30 | {mS} tbd (ITU-T SG15): ⚠️ $\color{red}{\textsf{setup a joint session with ITU-T}}$ |
 | October 23 | {mB} {xS} ⚠️ $\color{red}{\textsf{(Rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
 | October 16 | Cancelled |
-| October 9 | {mS} {x} ⚠️ $\color{red}{\textsf{(Rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
+| October 9 | [2026‐10‐09 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9010%E2%80%9009-IISOMI-Call) $\color{red}{\textsf{(Rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$ |
 | October 2 | Cancelled |
 | September 25 | [2026‐09‐25 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9009%E2%80%9025-IISOMI-Call)  |
 | September 18 | [2026‐09-18 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9009%E2%80%9018-IISOMI-Call) |
