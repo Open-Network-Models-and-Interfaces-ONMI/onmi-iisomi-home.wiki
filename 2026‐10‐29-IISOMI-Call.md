@@ -4,6 +4,7 @@
   * Kam Lam
   * Bernd Zeuner
   * Liping Chen
+  * Scott Mansfield
 
 # Agenda
   * Administrative
