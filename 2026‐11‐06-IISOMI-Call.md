@@ -21,9 +21,10 @@
 
 # Discussions
 
-  * Discussed the UML model related terminology in [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317) 
-    * The conclusion of the discussion has been added to the Issue. See https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6688059335. 
+  * Discussed the UML model related terminology in [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317), in particular to follow up on the agreement from the joint discussion with ITU-T Q14/15 last week. 
+    * The conclusion of the discussion today has been added to the Issue. See https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6688059335 for the details.
 
 
 # Next Meetings
-  * 13 November 2026 lead by Italo
+  * 13 November 2026, Italo to leadd
+  * 4 December 2026, Kam to lead
