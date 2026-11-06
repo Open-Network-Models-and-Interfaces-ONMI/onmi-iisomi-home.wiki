@@ -2,7 +2,6 @@
 
   * Kam Lam
   * Bernd Zeuner
-  * Scott Mansfield
 
 # Agenda
   * Administrative
@@ -22,8 +21,8 @@
 
 # Discussions
 
-  * XXX
-    * YYY
+  * Discussed the UML model related terminology in [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317) 
+    * The conclusion of the discussion has been added to the Issue. See https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6688059335. 
 
 
 # Next Meetings
