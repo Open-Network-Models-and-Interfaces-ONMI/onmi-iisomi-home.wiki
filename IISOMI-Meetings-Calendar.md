@@ -16,7 +16,7 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | November 27 | Cancelled |
 | November 20 | Cancelled |
 | November 13 | {mI} {xS} |
-| November 6 | {mK} {xJI} |
+| November 6 | [2026-11-06 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9011%E2%80%9006-IISOMI-Call)|
 | October 29 | [2026-10-29 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9010%E2%80%9029-IISOMI-Call) ITU-T SG15 |
 | October 23 | [2026‐10‐23 IISOMI Call](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-home/wiki/2026%E2%80%9010%E2%80%9023-IISOMI-Call) $\color{red}{\textsf{(Rescheduled at 7am EDT, 1pm CEST, 10pm AEDT)}}$|
 | October 16 | Cancelled |
