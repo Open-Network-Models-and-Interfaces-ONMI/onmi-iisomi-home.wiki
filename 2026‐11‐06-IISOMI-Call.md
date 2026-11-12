@@ -26,5 +26,5 @@
 
 
 # Next Meetings
-  * 13 November 2026, Italo to leadd
+  * 13 November 2026, Italo to lead
   * 4 December 2026, Kam to lead
