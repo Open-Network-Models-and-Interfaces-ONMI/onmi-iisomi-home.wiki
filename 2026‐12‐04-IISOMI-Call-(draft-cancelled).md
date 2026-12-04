@@ -1,6 +1,8 @@
 # Participants
 
   * Kam Lam
+  * Jonathan Sadler
+  * {BI}
 
 # Agenda
   * Administrative
