@@ -1,10 +1,6 @@
 # Participants
 
   * Kam Lam
-  * Bernd Zeuner
-  * Scott Mansfield
-  * Italo Busi
-  * Nigel Davis
 
 # Agenda
   * Administrative
