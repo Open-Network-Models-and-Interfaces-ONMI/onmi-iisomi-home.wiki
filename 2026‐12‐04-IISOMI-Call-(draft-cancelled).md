@@ -23,9 +23,9 @@
 
 # Discussions
 
-  * Discussed the UML model related terminology in [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317), in particular to follow up on the agreement from the joint discussion with ITU-T Q14/15 last week. 
+  * Not occurred. To discussed the UML model related terminology in [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317), in particular to follow up on the agreement from the joint discussion with ITU-T Q14/15 last week. 
     * The conclusion of the discussion on Nov 6 has been added to the Issue. See https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6688059335 for the details.
-    * Italo provided additional thoughts on [UML Information Model to YANG Data Model Terminology & Mapping Guidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6859636875)
+    * Additional thoughts from Italo on [UML Information Model to YANG Data Model Terminology & Mapping Guidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6859636875)
 
 
 # Next Meetings
