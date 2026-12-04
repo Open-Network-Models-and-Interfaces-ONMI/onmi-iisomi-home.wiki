@@ -17,7 +17,7 @@
     * UML model related terminology: [#317](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317)
       * Agree on updated section 7.2.2 Model Structure of the [UmlModellingGuidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/tree/develop/UmlModellingGuidelines)
       * Follow up on the agreed usage conventions of the Papyrus terminologies, i.e., Papyrus Workspace/Project/Model
-      * To review Italo's further thoughts on [UML Information Model to YANG Data Model Terminology & Mapping Guidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6859636875)  
+      * Further thoughts on [UML Information Model to YANG Data Model Terminology & Mapping Guidelines](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317#issuecomment-6859636875)  
     * Gendoc DD filename conventions
     * [GitHub issues](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-iisomi-uml-common/issues/317)
     * Plan the next steps of the deliverable publications
