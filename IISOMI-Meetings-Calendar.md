@@ -11,8 +11,8 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 | ------------ | ------- |
 | December 25 | Cancelled |
 | December 18 | {mI} {} |
-| December 11 | {mS} {xB} |
-| December 04 | {mK} {xBI} |
+| December 11 | Cancelled |
+| December 04 | Cancelled |
 | November 27 | Cancelled |
 | November 20 | Cancelled |
 | November 13 | Cancelled |
