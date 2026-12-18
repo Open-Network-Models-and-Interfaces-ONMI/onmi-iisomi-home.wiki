@@ -4,6 +4,13 @@ https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a
 # 2027
 | Date         | Minutes |
 | ------------ | ------- |
+| February 26 | Cancelled (ITU-T SG15) |
+| February 19 | {mS} {} (ITU-T SG15) |
+| February 12 | {mI} {} |
+| February 5 | {mJ} {} |
+| January 29 | {mB} {} |
+| January 22 | {mS} {} |
+| January 15 | {mI} {xS} |
 | January 08 | {mB} {} |
 | January 01 | Cancelled |
 # 2026
